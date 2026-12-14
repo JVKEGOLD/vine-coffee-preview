@@ -1,0 +1,25 @@
+# PREVIEW: nothing on this site should be indexed until launch.
+# At launch replace this file with the block below (AI crawlers allowed) and point the Sitemap at the real domain.
+User-agent: *
+Disallow: /
+
+# --- launch version ---
+# User-agent: GPTBot
+# Allow: /
+# User-agent: OAI-SearchBot
+# Allow: /
+# User-agent: ChatGPT-User
+# Allow: /
+# User-agent: ClaudeBot
+# Allow: /
+# User-agent: Claude-SearchBot
+# Allow: /
+# User-agent: PerplexityBot
+# Allow: /
+# User-agent: Google-Extended
+# Allow: /
+# User-agent: Applebot-Extended
+# Allow: /
+# User-agent: *
+# Allow: /
+# Sitemap: https://<domain>/sitemap.xml

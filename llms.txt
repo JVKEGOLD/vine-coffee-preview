@@ -1,0 +1,14 @@
+# Vine Coffee Co.
+
+> Family-run specialty coffee trailer in Sandpoint, Idaho. House-made syrups, a short menu done well, canned coffee by pre-order, coffee for events, and order-ahead pickup at the window.
+
+## Pages
+- [Home](https://jvkegold.github.io/vine-coffee-preview/): this week's spot, menu highlights, canned coffee, reviews, events.
+- [Menu](https://jvkegold.github.io/vine-coffee-preview/menu): coffee, house lattes, non-coffee drinks, add-ons, bites.
+- [Order ahead](https://jvkegold.github.io/vine-coffee-preview/order): how pickup ordering works and canned coffee pre-orders.
+
+## Common questions
+- Where is Vine this week? The trailer moves around Sandpoint. Follow @vinecoffee.co on Instagram for this week's spot.
+- Usual hours: Tuesday to Saturday, 10 AM to 2 PM. Closed Sunday and Monday.
+- Canned coffee: 12 oz lattes and americanos. Order by Monday at noon for Tuesday pickup.
+- Events: festivals, markets, fairs, weddings. Message @vinecoffee.co on Instagram.
